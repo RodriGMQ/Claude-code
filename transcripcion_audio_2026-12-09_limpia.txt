@@ -1,0 +1,40 @@
+Transcripción del audio del 9 de diciembre (6 min 40 s)
+Revisión de objetivos de un trabajo sobre una heladería con varios locales. Habla el docente (le dicen «doctor») con estudiantes.
+Transcripción automática (Whisper small, audio limpiado), ordenada y corregida donde el sentido es claro. [ ] = poco claro o interpretado; «—» marca cambio de persona cuando se nota.
+
+[00:00] Estos son los locales que tenemos. Pero solamente ven [el tema de] la utilidad, nada más, ¿no? [fragmento poco claro]
+
+[00:20] ¿De dónde van a ser…? [poco claro] Claro. Acá solamente les voy a dar un análisis predictivo [aprox.]… A ver, bueno, a menos que tenga buen contexto, no hay que estar centrándonos en ese problema de sus locales.
+
+[00:33] —Ah, ya, está bien. ¿Tienen varios locales? —Son tres, pero estamos tomando [fragmento poco claro: «en vivo 52 porque nos fielan todos los dos»].
+
+[00:47] No es necesario; solamente en el día 1, como tiene 3… [poco claro] ¿En qué locales? —Claro. —Ya, ahí sí está. Que permita mejorar la toma de decisiones [aprox.].
+
+[01:01] No, acá lo que nos falta no es [poco claro] sino que todo esto… vamos a verlo de qué años: 10 años, ya solamente los 20 años… [tramo poco claro sobre cuántos años de historia se analizan]. Mejora el análisis de las ventas y la historia de costos de ambos locales [aprox.].
+
+[01:31] Acá lo que nos faltaría es establecer esto… ¡esto! Solo está esto: este objetivo solamente nos habla de las predicciones como tal. Así dice: analizar el comportamiento de la venta, [después] vamos a analizar… [poco claro]. Falta [algo] para que esté completo y responda a tu objetivo general. Esto nos falta. ¿Qué cosa podríamos poner? Digamos, tomar una decisión en relación con el producto menos vendido, por decirlo.
+
+[02:10] Ya. Eso es algo que les estoy planteando, pues, pero ustedes, ya con todo lo que saben, pueden formularlo y aplicar estrategias en relación con las ventas. De repente se me ocurre del producto… ¿Qué productos tienen ustedes?
+—Son helados de diferentes sabores.
+—Ya, pero no podemos con todos, o también podrías, de repente… —Sí, pero tendríamos que mencionar por qué: su análisis histórico y la tendencia [aprox.] como tal les va a salir, pues, cómo es la curva, y por qué de repente está abajo en uno. ¿Se dan cuenta? Entonces funciona eso: ustedes se plantean o establecen este objetivo acá.
+
+[02:50] ¿Qué cosas identificaron? De repente que uno de los productos es el que no tiene mucha rotación. Entonces yo me enfoco en ese producto: ¿qué es lo que quiero hacer con eso? Quiero incrementar el… no sé, cambiarle [poco claro]. La presentación… ¿Qué quiero hacer? —[Capacitar]… —[Capacitar a] mi personal. No lo sé [aprox.].
+
+[03:15] Y eso ustedes tendrían que establecerlo, ¿no? Y establecer estrategias de capacitación del personal. Por ejemplo, se me ocurre: cuando yo pongo «establecer estrategias de capacitación al personal», ya estoy asumiendo [que ese es el problema], claro, porque estoy asumiendo que yo voy a tomar esa decisión, por decirlo.
+—Ya, ya, ya, doctor.
+—Lo mismo va a tener que ser lo mismo, ¿ya? Y las demás [también]. Las presentaciones ya les voy a explicar. Ajá, acá bajan…
+
+[03:45] [Se lee el objetivo:] «…elaborar y validar un modelo predictivo de las ventas mensuales, estimar con él la utilidad operativa de los seis meses siguientes» [aprox.].
+
+[03:58] [Poco claro: «no lo entiendo… en los 36 años»]. Entonces miren ustedes lo que estaban haciendo primero acá: analizar el comportamiento; después de eso, elaborar un modelo… [poco claro] así como este hemos construido; primero lo mismo, constrúyanlo acá. Ah, ya, porque ahí ya va a involucrarse, si se dan cuenta. Escúchame, pues: acá hemos construido que primero van a analizar… pero no es necesario que se queden con esto de ventas históricas, y a su vez ustedes pueden hablar de las ventas, pero digamos de determinados productos. [Y] analizar el tema del personal.
+
+[04:32] —Doctor, una consulta. Si acá nosotros estamos tomando solamente los dos locales y queremos hacer un análisis predictivo de las ventas de ambos locales, porque están en diferentes ubicaciones, y no hemos tocado mucho los productos en los objetivos específicos, de repente nosotros podemos enfocarnos solamente en los dos locales, por decirlo.
+—En los dos locales, necesariamente. Entienden que ustedes ponen, pues… Y ustedes incluso pueden hacer una comparación.
+—Ajá, ahí voy.
+—Con la comparación de los dos locales: el local A, porque vende más que el [otro], y en función de eso se toma la decisión. Está muy bien.
+
+[05:01] Si es una heladería, el calor genera que consumas algo [helado]; y el otro hace frío, por eso es que no vende, pues son helados. Entonces ustedes toman la decisión: amoblar y colocar… no sé, hacer una redecoración… Y su decisión no solamente tiene que ser de palabras, sino [05:32] ¿cómo lo van a hacer? Después ya lo plantean. Pues esa misma pequeña guía que yo les digo: si es un plan… después de comprar e implementar, ustedes tienen que tener todo eso.
+
+Acá, por lo pronto, esto está planteado como si aún fuera un solo objetivo: lo analizo, después veo cómo es el comportamiento y después voy a formular una alternativa de solución. «Una alternativa de soluciones». Que ya no es… ya no es así. Ahora sí, ya me estás [entendiendo]. —Sí, sí, sí, doctor.
+
+[06:02] …[poco claro] de repente puede ser el área de producción. Esto: yo me enfoco en el área de ventas y el área, digamos, de marketing, por decirlo. —Claro. —Ya está, pero todo eso cumple lo mismo que les he explicado acá, en un caso pequeño. —Claro, claro. —Eso es así, ¿sí? ¿Ya? ¿Se entendió? —Ya. Sí, ahora sí. —Sí, doctor, sí, sí. Pero ahora, como lo hemos hablado, vamos a enfocar más en los locales. [Poco claro: «es que no respondía a todas las ciudades que no reciben… Yo sé cómo formular, pero no se lo ha hecho»].
