@@ -1,0 +1,85 @@
+# Salida automática (large-v3), audio 2026-12-23. V1 = Docente, V0 = Rodrigo. El número tras la voz es la confianza del texto. Sin corregir.
+00:00 V1 0.91 Mejorame la forma de redactar.
+00:02 V0 0.77 Ya, o sea, ¿cómo es tirar inicio?
+00:06 V1 0.92 Ahorita déjame terminar, voy avanzando, ¿ya? Describir las actividades realizadas, háblame sobre en qué ámbito, ¿ya? Cómo parte de prácticas profesionales, los cuales se orientan a desarrollar las competencias del perfil de gres eso o cumplir las competencias, no aplicárselo, cumplir las competencias, ¿ok?
+00:43 V1 0.55 No
+00:51 V1 0.87 me vas a hablar nada de qué es BNI, papá, me tienes que hablar de un chiquitito, chiquitito de contexto, en business, networking, la organización más grande del mundo, bla, bla, bla. ¿Eso no es dentro
+01:02 V0 0.89 de introducción?
+01:03 V1 1.00 Sí, pero es que en tu resumen me tienes que decir dónde hemos estado.
+01:07 V0 0.05 es
+01:09 V1 0.75 como que te digan el jato y ahí se marca qué rayos qué
+01:13 V0 0.84 será jato
+01:23 V1 0.54 lo mismo por favor,
+01:38 V1 0.89 ¿te acuerdas que teníamos un capítulo nuevo que yo les puse que era el de competencias puedes usar un poquito de esa literatura acá por favor, porque cuando tú entregas a Lupaca acá no vas a entregar ese capítulo, porque no está en nuestra estructura. Ah, ¿se lo
+01:52 V0 0.98 borró?
+01:52 V1 0.98 O sea, sí lo vas a borrar de tu informe, para mí está bien, yo te lo voy a calificar, pero vas a usar esa información un poco acá.
+01:59 V0 0.87 Ah, o sea... Para hablar qué competencias has desarrollado. O
+02:02 V1 1.00 sea,
+02:02 V0 0.97 es crear una versión 2, pero sin ese capítulo. Sin ese
+02:06 V1 0.76 capítulo, acá. Y ya, ¿por qué?
+02:08 V0 0.87 Dentro de la introducción.
+02:09 V1 0.96 Ajá, ajá.
+02:36 V1 0.92 ¿Cuándo se habla de tu diagnóstico del área de marketing?
+02:49 V1 0.81 Muy bien, Rodri, has de cantar. Genial Cadena de valor, fantástico
+03:05 V1 0.88 Voy a hacer algo loco Voy a juntar todos sus planes, los voy a poner por la rubra Y que va a ver cuál es el primer puesto Ok, mis Ficha de la función, título de la función
+03:25 V1 0.93 Esto es todo ¿Hasta dónde estudias? Hasta
+03:29 V0 0.88 esta parte Muy bien Acabo
+04:24 V0 0.79 de Sin encima porque antes no había No había una
+04:28 V1 0.90 línea base, ¿no es cierto?
+04:30 V0 0.77 Lo dejé ahí, lo puse De nosotros sí, ¿no? Que tiene tiempo estimado Todo esto
+04:48 V1 0.92 lo vas a vaciar Arriba ya Para
+04:50 V0 0.99 la introducción, ¿verdad?
+04:52 V1 0.88 Sí Guau, qué chévere No lo vas a borrar Ponlo como en ex O sea, todo tu capítulo Sí, ponlo como en ex Bájalo abajo Bájalo abajo Bájalo en ex Lo
+05:08 V0 0.77 que es lo más simple Es el marco, ¿no? Teoría Creo que Tiene Tiene 40 páginas
+05:20 V1 0.90 Evítale poner noción, como te dije. Eso es solamente lo
+05:24 V0 0.87 que le puso al inicio, ¿no?
+05:26 V1 0.94 Evítalo. O sea, quiero tener una lectura fluida, que no se sepa nunca qué ha sido con cartografía o qué ha sido todo, sino que hayas hecho tan bonito el resumen que suena hasta casi natural cada par.
+05:38 V0 0.38 Ok.
+05:38 V1 0.87 ¿Ya? No le pongas clasificación, vinculación, caracterización. Eso de
+05:46 V0 0.92 forma... Que
+05:46 V1 0.84 sea muy orgánica. Ajá, así que le pones características o
+05:50 V0 0.96 tipos.
+05:52 V1 0.07 eso
+05:52 V0 0.63 no ejemplificación no
+05:55 V1 0.87 ejemplo como se usa o como se aplica la aplicación
+06:00 V0 0.38 ya
+06:03 V1 0.80 automatización es esta wow tengo hasta 5, 6, 7, 8, 9 autores y veces esta fantástica
+06:16 V0 0.57 esto es de referencia te puedo apretar esta. Sí,
+06:22 V1 0.44 tenía este.
+06:44 V1 0.95 Ese es mi punto
+06:45 V0 0.87 central. Ay, no sé.
+07:19 V0 0.84 Esa es mi pila antigua de presión, que está ya manejada. Mi pila nueva y pila final, por la casa y final, hasta que me dijeron que tengo que cambiar todo, pero puse el final. Me dijeron, no, tienes que enfocarte Otra cosa Son muchas
+07:53 V0 0.86 las recomendaciones
+07:55 V1 0.90 Debería ser una recomendación Por cada función Debería
+08:01 V0 0.89 Eso son las Conclusiones Debería ser una conclusión
+08:05 V1 0.94 por cada recomendación
+08:06 V0 0.85 ¿Cómo? Por cada función
+08:10 V1 0.96 Pero no te preocupes, nadie te va a fastidiar Es lo que Mínimamente van a reconocer o buscar Que haya una conclusión por cada función Pero si has puesto más ¿Qué pasa si es que te dicen que te grabes con tesis?
+08:26 V0 0.93 ¿Eso? ¿Eso vale?
+08:28 V1 0.56 Claro, te convertimos nomás Pues a metodología estadística Ah,
+08:31 V0 0.45 ok Muy
+08:33 V1 0.90 bueno, Rodri Muy bueno Está sobresaliente, de verdad ¿El
+08:39 V0 0.99 balance
+08:41 V1 0.98 lo tienes?
+08:42 V0 0.84 Está al final Mucho referencia Eso es El peso, mis Te le van a pedir un peso grande pero dentro del convenio que me dio te mencionan los montos eso no lo puse porque mencionan montos
+09:06 V1 0.81 felicitaciones casi nadie las tiene
+09:10 V0 0.87 eso puse de registro pero son horas subestimadas debajo puse las fotos entre las fechas de registro y por el caso que lo quieran ver más
+09:28 V1 0.05 Así,
+09:33 V1 0.90 pero más grande Más grande ya O sea, no me achiques las tablas Utiliza una buena malla Con cabeceras en cada hoja No me has hablado arriba De que has dejado un balance escorca Eso
+09:52 V0 0.72 no lo mencioné Lo mencioné como un complemento para poder seguir en tu
+10:00 V1 0.79 diagnóstico, menciónelo y en tus conclusiones también en mis
+10:03 V0 0.83 conclusiones este es el flujo que ejecute el flujo funciona de tres formas uno es el que recibe la aprobación otro es el arranque todo, todo, todo, pero los días de que inicia el arranque del diario después pasamos acá este y después este para poder ver los mensajes
+10:27 V1 0.81 ¿es lo que me mostrabas en WhatsApp? sí,
+10:29 V0 0.89 eso es lo que le mostré pero lo vamos a cambiar eso es la peluquería de contenido el cual está vinculado por diferentes
+10:39 V1 0.90 links ¿cuánto bien le hace a BNI eso? ¿lo han transformado en ratios de conversión? no, porque
+10:44 V0 0.81 ya hemos cambiado la estrategia y yo ya estoy sufriendo porque todo el contenido eso no cumple tiene que ver de nuevo ok esos son para las skills arriba ¿qué
+11:04 V1 0.76 has instalado?
+11:05 V0 0.82 esos para enviar el correo, porque antes se enviaba simplemente de copy, para el correo ahora se envía un correo de hecho eso es todo el análisis que se hizo el PST eso es todo
+11:26 V1 0.96 Quizás primero pones el análisis y luego el balance escolar
+11:29 V0 0.77 Ah, o sea, arriba El análisis y después el balance escolar Y
+11:33 V1 0.94 habla en tus conclusiones y en tus actividades Del balance escolar
+11:37 V0 0.83 Lo menciono De forma breve
+11:42 V1 0.92 Habla por ejemplo cuántos objetivos se definieron Cuántas estrategias se definieron, cuántas tácticas Cómo pertenece eso al área del marketing Cómo impulsa la gestión, tal cual ¿Y el papá?
+11:52 V0 0.31 Tú
+11:53 V1 0.83 también tienes que estar muy bien, ¿no?
+11:55 V0 0.74 Sí Gracias.
